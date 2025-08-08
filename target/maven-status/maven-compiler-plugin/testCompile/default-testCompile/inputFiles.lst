@@ -1,0 +1,5 @@
+/home/ubuntu/guardiao-fiscal/src/test/java/br/gov/mg/sefaz/guardiaofiscal/rules/MotorDeRegrasServiceTest.java
+/home/ubuntu/guardiao-fiscal/src/test/java/br/gov/mg/sefaz/guardiaofiscal/validation/CNPJValidatorTest.java
+/home/ubuntu/guardiao-fiscal/src/test/java/br/gov/mg/sefaz/guardiaofiscal/GuardiaoFiscalNovoApplicationTests.java
+/home/ubuntu/guardiao-fiscal/src/test/java/br/gov/mg/sefaz/guardiaofiscal/controller/NotaFiscalControllerTest.java
+/home/ubuntu/guardiao-fiscal/src/test/java/br/gov/mg/sefaz/guardiaofiscal/service/FiscalizacaoServiceTest.java

@@ -1,0 +1,5 @@
+br/gov/mg/sefaz/guardiaofiscal/rules/MotorDeRegrasServiceTest.class
+br/gov/mg/sefaz/guardiaofiscal/service/FiscalizacaoServiceTest.class
+br/gov/mg/sefaz/guardiaofiscal/controller/NotaFiscalControllerTest.class
+br/gov/mg/sefaz/guardiaofiscal/validation/CNPJValidatorTest.class
+br/gov/mg/sefaz/guardiaofiscal/GuardiaoFiscalNovoApplicationTests.class
